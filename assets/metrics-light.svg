@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="20,782 release downloads (claude-desktop-rpm), 111 stars (across public repos), 86 public pull requests (own and upstream), 9,085 commits (all time, incl. private work), downloads +12,658 in 20 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="21,228 release downloads (claude-desktop-rpm), 112 stars (across public repos), 86 public pull requests (own and upstream), 9,085 commits (all time, incl. private work), downloads +13,104 in 21 days">
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
   .v{font-size:30px;font-weight:600;fill:#1f2328;letter-spacing:-.01em}.l{font-size:14px;fill:#1f2328}.s{font-size:12px;fill:#59636e}.g{font-size:11px;font-weight:600;fill:#1a7f37}
 </style>
 <rect x=".5" y=".5" width="839" height="131" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
   
-  <text x="28" y="58" class="v">20,782</text>
+  <text x="28" y="58" class="v">21,228</text>
   <text x="28" y="82" class="l">release downloads</text>
   <text x="28" y="100" class="s">claude-desktop-rpm</text>
   <line x1="210" y1="32" x2="210" y2="98" stroke="#d1d9e0"/>
-  <text x="224" y="58" class="v">111</text>
+  <text x="224" y="58" class="v">112</text>
   <text x="224" y="82" class="l">stars</text>
   <text x="224" y="100" class="s">across public repos</text>
   <line x1="406" y1="32" x2="406" y2="98" stroke="#d1d9e0"/>
@@ -20,7 +20,7 @@
   <text x="616" y="58" class="v">9,085</text>
   <text x="616" y="82" class="l">commits</text>
   <text x="616" y="100" class="s">all time, incl. private work</text>
-  <polyline points="0.0,14.0 3.4,13.8 6.7,13.3 10.1,12.8 13.5,12.2 16.8,11.5 20.2,10.7 23.6,9.6 26.9,8.5 30.3,7.8 33.7,7.1 37.1,5.9 40.4,5.0 43.8,4.1 47.2,3.3 50.5,2.6 53.9,2.0 57.3,1.3 60.6,0.4 64.0,0.0" transform="translate(138 30)" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="202" y="58" class="g" text-anchor="end">+12,658 in 20d</text>
-<text x="812" y="120" class="s" text-anchor="end" style="font-size:11px">updated Dec 16, 2026</text>
+  <polyline points="0.0,14.0 3.2,13.8 6.4,13.3 9.6,12.8 12.8,12.3 16.0,11.5 19.2,10.8 22.4,9.8 25.6,8.7 28.8,8.0 32.0,7.3 35.2,6.2 38.4,5.3 41.6,4.4 44.8,3.6 48.0,3.0 51.2,2.4 54.4,1.8 57.6,0.9 60.8,0.5 64.0,0.0" transform="translate(138 30)" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="202" y="58" class="g" text-anchor="end">+13,104 in 21d</text>
+<text x="812" y="120" class="s" text-anchor="end" style="font-size:11px">updated Dec 17, 2026</text>
 </svg>
