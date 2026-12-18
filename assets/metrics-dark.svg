@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="21,228 release downloads (claude-desktop-rpm), 112 stars (across public repos), 86 public pull requests (own and upstream), 9,085 commits (all time, incl. private work), downloads +13,104 in 21 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="21,816 release downloads (claude-desktop-rpm), 112 stars (across public repos), 86 public pull requests (own and upstream), 9,085 commits (all time, incl. private work), downloads +13,692 in 22 days">
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
   .v{font-size:30px;font-weight:600;fill:#e6edf3;letter-spacing:-.01em}.l{font-size:14px;fill:#e6edf3}.s{font-size:12px;fill:#9198a1}.g{font-size:11px;font-weight:600;fill:#3fb950}
 </style>
 <rect x=".5" y=".5" width="839" height="131" rx="6" fill="#0d1117" stroke="#30363d"/>
   
-  <text x="28" y="58" class="v">21,228</text>
+  <text x="28" y="58" class="v">21,816</text>
   <text x="28" y="82" class="l">release downloads</text>
   <text x="28" y="100" class="s">claude-desktop-rpm</text>
   <line x1="210" y1="32" x2="210" y2="98" stroke="#30363d"/>
@@ -20,7 +20,7 @@
   <text x="616" y="58" class="v">9,085</text>
   <text x="616" y="82" class="l">commits</text>
   <text x="616" y="100" class="s">all time, incl. private work</text>
-  <polyline points="0.0,14.0 3.2,13.8 6.4,13.3 9.6,12.8 12.8,12.3 16.0,11.5 19.2,10.8 22.4,9.8 25.6,8.7 28.8,8.0 32.0,7.3 35.2,6.2 38.4,5.3 41.6,4.4 44.8,3.6 48.0,3.0 51.2,2.4 54.4,1.8 57.6,0.9 60.8,0.5 64.0,0.0" transform="translate(138 30)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="202" y="58" class="g" text-anchor="end">+13,104 in 21d</text>
-<text x="812" y="120" class="s" text-anchor="end" style="font-size:11px">updated Dec 17, 2026</text>
+  <polyline points="0.0,14.0 3.0,13.8 6.1,13.3 9.1,12.9 12.2,12.3 15.2,11.7 18.3,10.9 21.3,10.0 24.4,8.9 27.4,8.3 30.5,7.6 33.5,6.5 36.6,5.7 39.6,4.8 42.7,4.1 45.7,3.5 48.8,2.9 51.8,2.3 54.9,1.4 57.9,1.1 61.0,0.6 64.0,0.0" transform="translate(138 30)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="202" y="58" class="g" text-anchor="end">+13,692 in 22d</text>
+<text x="812" y="120" class="s" text-anchor="end" style="font-size:11px">updated Dec 18, 2026</text>
 </svg>
