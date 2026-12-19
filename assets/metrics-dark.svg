@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="21,816 release downloads (claude-desktop-rpm), 112 stars (across public repos), 86 public pull requests (own and upstream), 9,085 commits (all time, incl. private work), downloads +13,692 in 22 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="22,806 release downloads (claude-desktop-rpm), 114 stars (across public repos), 86 public pull requests (own and upstream), 9,104 commits (all time, incl. private work), downloads +14,682 in 23 days">
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
   .v{font-size:30px;font-weight:600;fill:#e6edf3;letter-spacing:-.01em}.l{font-size:14px;fill:#e6edf3}.s{font-size:12px;fill:#9198a1}.g{font-size:11px;font-weight:600;fill:#3fb950}
 </style>
 <rect x=".5" y=".5" width="839" height="131" rx="6" fill="#0d1117" stroke="#30363d"/>
   
-  <text x="28" y="58" class="v">21,816</text>
+  <text x="28" y="58" class="v">22,806</text>
   <text x="28" y="82" class="l">release downloads</text>
   <text x="28" y="100" class="s">claude-desktop-rpm</text>
   <line x1="210" y1="32" x2="210" y2="98" stroke="#30363d"/>
-  <text x="224" y="58" class="v">112</text>
+  <text x="224" y="58" class="v">114</text>
   <text x="224" y="82" class="l">stars</text>
   <text x="224" y="100" class="s">across public repos</text>
   <line x1="406" y1="32" x2="406" y2="98" stroke="#30363d"/>
@@ -17,10 +17,10 @@
   <text x="420" y="82" class="l">public pull requests</text>
   <text x="420" y="100" class="s">own and upstream</text>
   <line x1="602" y1="32" x2="602" y2="98" stroke="#30363d"/>
-  <text x="616" y="58" class="v">9,085</text>
+  <text x="616" y="58" class="v">9,104</text>
   <text x="616" y="82" class="l">commits</text>
   <text x="616" y="100" class="s">all time, incl. private work</text>
-  <polyline points="0.0,14.0 3.0,13.8 6.1,13.3 9.1,12.9 12.2,12.3 15.2,11.7 18.3,10.9 21.3,10.0 24.4,8.9 27.4,8.3 30.5,7.6 33.5,6.5 36.6,5.7 39.6,4.8 42.7,4.1 45.7,3.5 48.8,2.9 51.8,2.3 54.9,1.4 57.9,1.1 61.0,0.6 64.0,0.0" transform="translate(138 30)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="202" y="58" class="g" text-anchor="end">+13,692 in 22d</text>
-<text x="812" y="120" class="s" text-anchor="end" style="font-size:11px">updated Dec 18, 2026</text>
+  <polyline points="0.0,14.0 2.9,13.8 5.8,13.4 8.7,12.9 11.6,12.4 14.5,11.8 17.5,11.1 20.4,10.2 23.3,9.3 26.2,8.7 29.1,8.0 32.0,7.0 34.9,6.2 37.8,5.4 40.7,4.7 43.6,4.2 46.5,3.7 49.5,3.1 52.4,2.3 55.3,1.9 58.2,1.5 61.1,0.9 64.0,0.0" transform="translate(138 30)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="202" y="58" class="g" text-anchor="end">+14,682 in 23d</text>
+<text x="812" y="120" class="s" text-anchor="end" style="font-size:11px">updated Dec 19, 2026</text>
 </svg>
