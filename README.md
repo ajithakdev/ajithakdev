@@ -6,7 +6,7 @@
 ### Open source
 
 <!-- featured:start -->
-**[claude-desktop-rpm](https://github.com/ajithakdev/claude-desktop-rpm)** · v1.6.0, Dec 30, 2026 · 142 stars<br />
+**[claude-desktop-rpm](https://github.com/ajithakdev/claude-desktop-rpm)** · v1.6.0, Dec 30, 2026 · 144 stars<br />
 Installs Anthropic's official Claude Desktop on Fedora: checksum-verified, no root, updates itself. Fixes dark mode, the tray icon, GNOME search and Cowork (KVM). One Bash script.
 <!-- featured:end -->
 
@@ -15,6 +15,7 @@ Installs Anthropic's official Claude Desktop on Fedora: checksum-verified, no ro
 <!-- live:start -->
 | | Product | What it is | Built with |
 | :-: | --- | --- | --- |
+| <img src="assets/up.svg" width="14" height="14" alt="up" /> | **claude-desktop-rpm**<br /><sub><a href="https://claude-desktop-rpm.ajithakdev.com">claude-desktop-rpm.ajithakdev.com</a></sub> | Unofficial installer for Claude Desktop on Fedora and openSUSE | Bash, static HTML, live GitHub graphs |
 | <img src="assets/up.svg" width="14" height="14" alt="up" /> | **Toolglass**<br /><sub><a href="https://toolglass.ajithakdev.com">toolglass.ajithakdev.com</a></sub> | 41 developer tools, all client-side | React, TypeScript, Vite, offline PWA |
 | <img src="assets/up.svg" width="14" height="14" alt="up" /> | **MeterX**<br /><sub><a href="https://meterx.ajithakdev.com">meterx.ajithakdev.com</a></sub> | Speed test extension with a bufferbloat grade | WebExtension, Cloudflare Workers |
 | <img src="assets/up.svg" width="14" height="14" alt="up" /> | **Minnoli**<br /><sub><a href="https://minnoli.ajithakdev.com">minnoli.ajithakdev.com</a></sub> | Fetches Tamil Nadu electricity bills | Next.js, Tesseract.js OCR, AES-GCM in the browser |
