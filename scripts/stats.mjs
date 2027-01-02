@@ -10,6 +10,7 @@ const FEATURED_ABOUT = "Installs Anthropic's official Claude Desktop on Fedora: 
 
 // [name, live URL, label shown, what it is, built with]; each URL is checked on every run for the status dot
 const LIVE = [
+  ["claude-desktop-rpm", "https://claude-desktop-rpm.ajithakdev.com", "claude-desktop-rpm.ajithakdev.com", "Unofficial installer for Claude Desktop on Fedora and openSUSE", "Bash, static HTML, live GitHub graphs"],
   ["Toolglass", "https://toolglass.ajithakdev.com", "toolglass.ajithakdev.com", "41 developer tools, all client-side", "React, TypeScript, Vite, offline PWA"],
   ["MeterX", "https://meterx.ajithakdev.com", "meterx.ajithakdev.com", "Speed test extension with a bufferbloat grade", "WebExtension, Cloudflare Workers"],
   ["Minnoli", "https://minnoli.ajithakdev.com", "minnoli.ajithakdev.com", "Fetches Tamil Nadu electricity bills", "Next.js, Tesseract.js OCR, AES-GCM in the browser"],
@@ -83,6 +84,11 @@ let history = {};
 try { history = JSON.parse(readFileSync(HISTORY, "utf8")); } catch (e) { if (e.code !== "ENOENT") throw e; }
 history[now.toISOString().slice(0, 10)] = stats.downloads;
 writeFileSync(HISTORY, `${JSON.stringify(history, null, 1)}\n`);
+// the same for the featured repo's stars, read by the graphs on claude-desktop-rpm.ajithakdev.com
+const STARS = "data/stars.json";
+const starDays = JSON.parse(readFileSync(STARS, "utf8"));
+starDays[now.toISOString().slice(0, 10)] = f.stargazerCount;
+writeFileSync(STARS, `${JSON.stringify(starDays, null, 1)}\n`);
 const tr = trend(history);
 
 const n = (v) => v.toLocaleString("en-US");
